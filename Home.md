@@ -21,12 +21,13 @@ This methods returns a promise (see example below)
   console.log("Found " + result.total + " license plate(s)");
 
   //loop through results
-  // result.license.forEach(function(license, index){
-  //   console.log("license [" + index + "] " + license);
-  // });
-  // result.licenseConfidence.forEach(function(license, index){
-  //   console.log("license [" + index + "] Confidence: " + license);
-  // });
+  result.license.forEach(function(license, index){
+   console.log("license [" + index + "] " + license);
+  });
+
+  result.licenseConfidence.forEach(function(license, index){
+   console.log("license [" + index + "] Confidence: " + license);
+  });
 
   //check results by array index
   console.log(result.license[0]);
