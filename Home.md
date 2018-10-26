@@ -17,7 +17,7 @@ Ex:
 To use ALPR call the function "alpr.decode()"
 This methods returns a promise (see example below)
 
-```alpr.decode("licensePlate.jpg").then((result) => {
+alpr.decode("licensePlate.jpg").then((result) => {
   console.log("Found " + result.total + " license plate(s)");
 
   //loop through results
@@ -34,5 +34,5 @@ This methods returns a promise (see example below)
   console.log(result.licenseConfidence[0]);
 }).catch((error) => {
   console.log(error);
-});```
+});
 
