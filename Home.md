@@ -35,5 +35,6 @@ alpr.decode("licensePlate.jpg").then((result) => {
   console.log(result.licenseConfidence[0]);
 }).catch((error) => {
   console.log(error);
-});```
+});
+```
 
